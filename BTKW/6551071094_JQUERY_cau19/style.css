@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+  line-height: 1.6;
+}
+
+form {
+  border: 1px solid #ccc;
+  padding: 20px;
+  width: 300px;
+}
+
+#ketQua {
+  margin-top: 20px;
+}
+
+.ticket {
+  border: 1px solid #999;
+  background-color: #f9f9f9;
+  padding: 10px;
+  margin-bottom: 10px;
+  width: 280px;
+}
+.ticket h4 {
+  margin: 0;
+  color: #333;
+}
+.ticket p {
+  margin: 4px 0;
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Mua vé xem phim</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <h2>Mua vé</h2>
+  <form id="formVe">
+    <label>Ngày chiếu:</label>
+    <input type="date" id="ngayChieu"><br><br>
+
+    <label>Phim:</label>
+    <select id="phim">
+      <option value="">--Chọn phim--</option>
+      <option value="Yêu em bất chấp" data-gia="45000" data-phong="A" data-suatchieu="17h - 19h">Yêu em bất chấp</option>
+      <option value="Mắt biếc" data-gia="50000" data-phong="B" data-suatchieu="17h - 19h">Mắt biếc</option>
+      <option value="Hai Phượng" data-gia="55000" data-phong="C" data-suatchieu="20h - 22h">Hai Phượng</option>
+      <option value="Em chưa 18" data-gia="35000" data-phong="D" data-suatchieu="20h - 22h">Em chưa 18</option>
+    </select><br><br>
+
+    <label>Chọn chỗ ngồi:</label>
+    <select id="ghe" multiple size="4">
+      <option value="Ghế 01">Ghế 01</option>
+      <option value="Ghế 02">Ghế 02</option>
+      <option value="Ghế 03">Ghế 03</option>
+      <option value="Ghế 04">Ghế 04</option>
+    </select><br><br>
+
+    <button type="button" id="btnMua">Mua vé</button>
+  </form>
+
+  <h3>Thông tin vé:</h3>
+  <div id="ketQua"></div>
+</body>
+</html>
